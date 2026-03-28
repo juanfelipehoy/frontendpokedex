@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.search-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.pokemon-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+.pokemon-card img {
+    width: 80px;
+    height: 80px;
+}
+
+.undiscovered img {
+  filter: grayscale(100%);
+}
+
+.undiscovered h3,
+.undiscovered p,
+.undiscovered .type {
+  color: #aaa;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.discovered {
+  background-color: #f9f9f9;
+}
+
+.discovered img {
+  filter: grayscale(0%);
+}
